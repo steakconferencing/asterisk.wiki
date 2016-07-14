@@ -14,7 +14,7 @@ Additional software requirements
 * [Opus](https://www.opus-codec.org/) (v1.1)
 * [libfftw](http://www.fftw.org/) (v3.3.4)
 
-__ATTENTION:__ PJSIP must be used in version 2.4.5 for a succesful.
+__ATTENTION:__ PJSIP must be used in version 2.4.5!
 Some patches for required in Asterisk to work with newer versions were not backported to v13.6.0.
 
 ###Install requirements
