@@ -20,9 +20,12 @@ Some patches for required in Asterisk to work with newer versions were not backp
 ###Install requirements
 ```shell
 sudo apt install build-essential
-sudo apt build-dep asterisk pjsip
+sudo apt build-dep asterisk
 sudo apt install libopus-dev libfftw3-dev 
 ```
+
+__ATTENTION:__ For `build-dep` it is required to enable the source repositories. See /etc/apt/sources.lists.
+After editing run `sudo apt update`.
 
 ###Build and install PJSIP
 
