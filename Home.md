@@ -43,7 +43,7 @@ Building STEAK-enhanced Asterisk
 
 ###Download STEAK-enhanced Asterisk source code:
 ```shell
-git clone -b steak --single-branch https://github.com/steakconferencing/asterisk
+git clone -b steak-13.6.0 --single-branch https://github.com/steakconferencing/asterisk
 ```
 
 ###Prepare building:
