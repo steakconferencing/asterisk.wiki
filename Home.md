@@ -19,7 +19,7 @@ Some patches for required in Asterisk to work with newer versions were not backp
 
 ###Install requirements
 ```shell
-sudo apt install build-essential
+sudo apt install build-essential subversion
 sudo apt build-dep asterisk
 sudo apt install libopus-dev libfftw3-dev 
 ```
