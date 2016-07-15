@@ -60,5 +60,5 @@ make menuselect
 
 ###Build and install:
 ```shell
-make && make install
+make && sudo make install
 ```
