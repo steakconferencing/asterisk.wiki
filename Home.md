@@ -10,7 +10,7 @@ Please make sure that you can compile the unmodified version Asterisk itself.
 
 Additional software requirements
 ---
-* [PJSIP](http://www.pjsip.org/) v2.4.5 ([download](http://svn.pjsip.org/repos/pjproject/tags/2.4.5/))
+* [PJSIP](http://www.pjsip.org/) (v2.4.5) ([download](http://svn.pjsip.org/repos/pjproject/tags/2.4.5/))
 * [Opus](https://www.opus-codec.org/) (v1.1)
 * [libfftw](http://www.fftw.org/) (v3.3.4)
 
@@ -19,7 +19,7 @@ Some patches for required in Asterisk to work with newer versions were not backp
 
 ###Install requirements
 ```shell
-sudo apt install build-essentional
+sudo apt install build-essential
 sudo apt build-dep asterisk pjsip
 sudo apt install libopus-dev libfftw3-dev 
 ```
