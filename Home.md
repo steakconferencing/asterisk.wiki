@@ -35,7 +35,7 @@ Download, compile, and install PJSIP v2.4.5:
 svn co http://svn.pjsip.org/repos/pjproject/tags/2.4.5/
 cd 2.4.5
 ./configure --prefix=/usr --enable-shared --disable-sound --disable-resample --disable-video --disable-opencore-amr CFLAGS='-O2 -DNDEBUG'
-make dep && make && make install
+make dep && make && sudo make install
 ```
 
 Building STEAK-enhanced Asterisk
